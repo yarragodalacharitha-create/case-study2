@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointments</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body onload="loadAppointments()">
+
+<div class="container">
+    <h2>Book Appointment</h2>
+
+    <select id="doctor">
+        <option value="">Select Doctor</option>
+        <option>Dr. Ramesh</option>
+        <option>Dr. Suma</option>
+    </select>
+
+    <input type="date" id="date">
+    <textarea id="reason" placeholder="Reason"></textarea>
+    <button onclick="bookAppointment()">Book</button>
+
+    <h3>Your Appointments</h3>
+    <div id="appointmentList"></div>
+</div>
+
+</body>
+</html>
